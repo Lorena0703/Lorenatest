@@ -1,0 +1,67 @@
+body {
+    background: #101010;
+    color: #fafafa;
+    font-family: 'Inter', 'Roboto Mono', 'Courier New', Courier, monospace;
+    margin: 0;
+    padding: 0;
+    letter-spacing: 0.02em;
+}
+.container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 32px;
+    background: #161616;
+    border-radius: 24px;
+    box-shadow: 0 4px 32px rgba(0,0,0,0.32);
+}
+header h1 {
+    font-size: 2.7rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    margin-bottom: 32px;
+    color: #fff;
+    text-transform: uppercase;
+}
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    margin-bottom: 40px;
+}
+.headshot {
+    width: 124px;
+    height: 124px;
+    border-radius: 100%;
+    border: 2px solid #fafafa;
+    background: #1a1a1a;
+    object-fit: cover;
+    filter: grayscale(1) contrast(1.15);
+    box-shadow: 0 2px 16px rgba(0,0,0,0.32);
+}
+.bio {
+    flex: 1;
+}
+section h2 {
+    margin-top: 0;
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: #eee;
+    letter-spacing: 0.08em;
+    border-bottom: 1px solid #222;
+    padding-bottom: 4px;
+    margin-bottom: 8px;
+}
+section ul {
+    margin: 0;
+    padding: 0 0 0 19px;
+}
+section ul li {
+    margin-bottom: 6px;
+    font-size: 1.05rem;
+}
+.recent-work ul {
+    list-style-type: square;
+}
+::-webkit-scrollbar {
+    display: none;
+}
